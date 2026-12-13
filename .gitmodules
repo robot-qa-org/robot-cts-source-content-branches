@@ -1,0 +1,3 @@
+[submodule "vendor/sub"]
+	path = vendor/sub
+	url = https://github.com/robot-qa-org/robot-cts-source-content-sub-target.git
