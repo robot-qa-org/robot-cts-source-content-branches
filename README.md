@@ -1,2 +1,3 @@
 # robot-cts-source-content-branches
-Robot CTS GitHub connector fixtures
+
+Fixture of github/09.source_code_content (one branch per test file).
